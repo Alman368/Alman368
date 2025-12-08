@@ -31,10 +31,10 @@ It helps HR teams and managers handle shift scheduling, clock-in/out tracking, a
 Linux · Bash · Docker · Pentesting  
 
 **AI / ML**  
-Python · PyTorch · TensorFlow · Scikit-learn · Pandas  
+Python · PyTorch · TensorFlow · Scikit-learn · Pandas · Numpy  
 
 **Development**  
-JavaScript · PHP · MySQL · Oracle · MSSQL  
+Python · TypeScript · PHP · MySQL · Oracle  
 
 ---
 
@@ -42,3 +42,4 @@ JavaScript · PHP · MySQL · Oracle · MSSQL
 
 Open to collaborating on **security** and **applied AI** projects.  
 Feel free to reach out via email or LinkedIn.
+
