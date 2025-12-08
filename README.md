@@ -7,10 +7,6 @@
 Cybersecurity specialist & AI/ML engineer.  
 Passionate about building intelligent, secure systems that solve real-world problems.
 
-</div>
-
-<br/>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/alberto-bartolome-iruela-699b852b1/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -19,7 +15,6 @@ Passionate about building intelligent, secure systems that solve real-world prob
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
 </div>
 
 ---
@@ -55,6 +50,7 @@ Python · TypeScript · PHP · MySQL · Oracle
 
 Open to collaborating on **security** and **applied AI** projects.  
 Feel free to reach out via email or LinkedIn.
+
 
 
 
