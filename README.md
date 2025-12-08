@@ -20,8 +20,6 @@ Passionate about building intelligent, secure systems that solve real-world prob
   </a>
 </p>
 
-
-
 </div>
 
 ---
@@ -57,6 +55,7 @@ Python · TypeScript · PHP · MySQL · Oracle
 
 Open to collaborating on **security** and **applied AI** projects.  
 Feel free to reach out via email or LinkedIn.
+
 
 
 
