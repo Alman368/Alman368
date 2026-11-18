@@ -1,55 +1,25 @@
-<div align="center">
+# Alberto Bartolomé Iruela
 
-# 👋 Hi, I'm Alberto
+Final-year Cybersecurity and Artificial Intelligence Engineering student at the University of Málaga, working on the security and privacy of machine learning.
 
-### Building secure, intelligent systems — where cybersecurity meets AI
+- **Research:** my bachelor's thesis studies membership inference attacks and defences for tabular foundation models (TabPFN, TabICL, TabDPT). A paper is in preparation.
+- **Building:** [Schedulo](https://www.schedulo.es), a shift-management SaaS with an integrated AI agent, in production with real clients (closed source).
+- **Teaching:** technical mentor at the Google Cyber Bootcamp Málaga, where I led the creation of the HackFest CTF.
 
-Cybersecurity specialist & AI/ML engineer.  
-Passionate about building intelligent, secure systems that solve real-world problems.
+## Selected projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/albertobartolomeiruela/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:albertobartolomeiruela@gmail.com)
+| Project | What it is |
+|---|---|
+| [musicai](https://github.com/Alman368/musicai) | Piano music generation with an LSTM and a Music Transformer in PyTorch, with the full report, metrics and audio samples |
+| [winners](https://github.com/Alman368/winners) | Wildfire report from Sentinel-2 imagery: burned area, severity and affected towns (III Malackathon 2026, Indra Espacio challenge) |
+| [hackfest](https://github.com/Alman368/hackfest) | CTF challenge with PyYAML RCE and SUID privilege escalation, deployed with Docker |
+| [mogtab](https://github.com/Alman368/mogtab) | Visual most-recently-used Alt-Tab switcher for Hyprland, written in Rust |
+| [algoritmo-apriori](https://github.com/Alman368/algoritmo-apriori) | Association rules mined from more than 120,000 Lichess games |
 
-</div>
+## Tools
 
----
+Python · PyTorch · scikit-learn · pandas · NumPy · TypeScript · Rust · C · SQL · Linux · Bash · Docker
 
-## 🚀 Currently building: Schedulo
+## Contact
 
-**Schedulo** is an AI-powered HR SaaS that streamlines workforce and shift management.  
-It helps HR teams and managers handle shift scheduling, clock-in/out tracking, and employee oversight from a single, intuitive platform.
-
-**What Schedulo does:**
-- 💬 AI assistant for managers to query and manage teams
-- ⏰ Smart scheduling to automate shift planning
-- 📊 Centralized visibility over team activity
-
-> Schedulo is a closed-source startup project under active development.
-
----
-
-## 🛠️ Tech stack
-
-**Security**  
-Linux · Bash · Docker · Pentesting  
-
-**AI / ML**  
-Python · PyTorch · TensorFlow · Scikit-learn · Pandas · Numpy  
-
-**Development**  
-Python · TypeScript · PHP · MySQL · Oracle  
-
----
-
-## 🤝 Open to collaboration
-
-Open to collaborating on **security** and **applied AI** projects.  
-Feel free to reach out via email or LinkedIn.
-
-
-
-
-
-
-
-
+[alman368.github.io](https://alman368.github.io) · [LinkedIn](https://www.linkedin.com/in/albertobartolomeiruela/) · albertobartolomeiruela@gmail.com
